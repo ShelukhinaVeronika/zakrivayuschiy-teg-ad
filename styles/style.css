@@ -171,7 +171,6 @@
 
 .button__popup-open {
   display: flex;
-  flex-direction: row;
   justify-content: center;
   align-items: center;
   gap: 7px;
@@ -257,8 +256,6 @@
 
   .button__popup-open {
     flex-direction: column;
-    justify-content: center;
-    align-items: center;
     gap: 10px;
   }
 
