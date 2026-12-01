@@ -141,7 +141,6 @@
 
 .card__buttons {
   display: flex;
-  flex-direction: row;
   justify-content: end;
   align-items: center;
   gap: 5px;
@@ -247,10 +246,6 @@
 
 @media (width <=375px) {
   .header-mobile {
-    inline-size: 100%;
-  }
-
-  .card__item {
     inline-size: 100%;
   }
 
